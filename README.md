@@ -1,7 +1,7 @@
 # n8n-nodes-wiz
 
 This is an n8n community node. It lets you use WIZ OAuth2.0 credentials in your n8n workflows.
-> [!WARNING]
+> [!IMPORTANT]
 > The node doesn't contain any useful nodes. It is inteded for work with the base `GraphQL` or `HTTP Request` nodes
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/n8n-community-license/) workflow automation platform.
