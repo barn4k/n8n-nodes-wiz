@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-wiz.wiz",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.wiz.io/dev/quickstart"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.wiz.io/"
+			}
+		]
+	}
+}

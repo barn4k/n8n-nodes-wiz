@@ -1,0 +1,70 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "local: update n8n",
+      "type": "shell",
+      "command": "pnpm",
+      "args": [
+        "update",
+        "-g"
+      ],
+      "detail": "update n8n version to the latest",
+      "problemMatcher": []
+    },
+    {
+      "label": "local: update node_modules",
+      "type": "shell",
+      "command": "pnpm",
+      "args": [
+        "install"
+      ],
+      "detail": "update and replace node_modules",
+      "problemMatcher": []
+    },
+    {
+      "label": "local: update nodes",
+      "type": "shell",
+      "command": "npm",
+      "args": [
+        "update",
+        "--save"
+      ],
+      "detail": "update node package versions",
+      "problemMatcher": []
+    },
+    {
+      "label": "local: build in watch mode",
+      "type": "shell",
+      "command": "pnpm",
+      "args": [
+        "build:watch"
+      ],
+      "detail": "build custom node in watch mode",
+      "problemMatcher": []
+    },
+    {
+      "label": "local: run n8n dev",
+      "type": "shell",
+      "command": "$env:N8N_LOG_LEVEL='debug'; $env:N8N_DEV_RELOAD='true'; $env:NODE_TLS_REJECT_UNAUTHORIZED='0'; n8n start",
+      "detail": "run n8n in dev mode",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "local: publish",
+      "type": "shell",
+      "command": "pnpm",
+      "args": [
+        "run",
+        "release"
+      ],
+      "detail": "do not update version manually",
+      "problemMatcher": []
+    }
+  ]
+}

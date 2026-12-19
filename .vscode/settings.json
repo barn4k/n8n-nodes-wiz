@@ -1,0 +1,21 @@
+{
+    "folder-color.pathColors": [
+        {
+            "folderPath": "n8n-nodes-wiz\\dist\\",
+            "color": "foldercolorizer.color_afaf00"
+        },
+        {
+            "folderPath": "n8n-nodes-wiz\\credentials\\",
+            "color": "foldercolorizer.color_00af87"
+        },
+        {
+            "folderPath": "n8n-nodes-wiz\\nodes\\Wiz\\",
+            "color": "foldercolorizer.color_af87ff"
+        },
+        {
+            "folderPath": "n8n-nodes-wiz\\.vscode\\",
+            "color": "foldercolorizer.color_afafaf",
+            "badge": "SR"
+        }
+    ]
+}
