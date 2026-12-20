@@ -36,6 +36,13 @@ export class WizOAuth2Api implements ICredentialType {
 			required: true,
 		},
 		{
+			displayName: 'Tenant Endpoint',
+			description: 'Tenant endpoint for your WIZ account, e.g. https://api.us17.app.wiz.io',
+			name: 'tenantEndpoint',
+			type: 'string',
+			default: 'https://api.us17.app.wiz.io',		
+		},
+		{
 			displayName: 'Audience',
 			name: 'audience',
 			type: 'hidden',
@@ -106,7 +113,7 @@ export class WizOAuth2Api implements ICredentialType {
 
 	test: ICredentialTestRequest = {
 		request: {
-			baseURL: 'https://api.us17.app.wiz.io',
+			baseURL: '{{$credentials.tenantEndpoint}}',
 			url: '/graphql',
 			method: 'POST',
 			body: {
