@@ -15,7 +15,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/barn4k/n8n-nodes-wiz.git"
+        "url": "git+https://github.com/barn4k/n8n-nodes-wiz.git"
     },
     "scripts": {
         "build": "n8n-node build",
