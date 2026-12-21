@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-wiz",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "packageManager": "pnpm@10.22.0",
     "description": "Provides WIZ credentials for use in HTTP Request node or GraphQL node in n8n workflows.",
     "license": "MIT",
